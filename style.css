@@ -1,0 +1,21 @@
+h1{
+    color: brown;
+}
+
+h3{
+    background-color: red;
+    
+}
+
+.caixaInicial{
+    display: inline-block;
+}
+
+h4{
+    width: 60px;
+    background-color: rgb(255, 162, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
